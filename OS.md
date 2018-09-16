@@ -1,0 +1,1 @@
+150balbes have built many OS (armbian, archlinux, opensuse), download: https://yadi.sk/d/srrtn6kpnsKz2
