@@ -30,4 +30,14 @@ use `apk-tools-static` or `apk-tool`
 apk.static -X ${ALPINE_MIRROR}/edge/main -U --allow-untrusted --root mnt --initdb add alpine-base
 ```
 
-for alpine rootfs maybe still need manually setup rc-service 
+for alpine rootfs maybe still need manually setup rc-service
+
+- opensuse
+
+http://download.opensuse.org/ports/aarch64/distribution/leap/15.0/appliances/
+
+http://download.opensuse.org/ports/aarch64/tumbleweed/images/
+
+- LFS
+
+build yourself
