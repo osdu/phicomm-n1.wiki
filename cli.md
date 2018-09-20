@@ -49,3 +49,13 @@ telnet towel.blinkenlights.nl
 - web tools:
 
 [httpstat](https://github.com/reorx/httpstat/)
+
+- download video:
+
+[youtube-dl](https://github.com/rg3/youtube-dl)
+
+[you-get](https://github.com/soimort/you-get)
+
+- cli client for firefox send
+
+[send-cli](https://github.com/ehuggett/send-cli)
