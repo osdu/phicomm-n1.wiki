@@ -7,7 +7,7 @@
 - weather:
 
 ```
-curl wttr.in/Beijing
+curl "wttr.in/Beijing?lang=zh&m"
 ```
 
 ```
