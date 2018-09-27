@@ -28,6 +28,16 @@ printf "WIFI:S:@PHICOMM;T:WPA;P:12345678;;" | curl -F-=\<- qrenco.de
 
 https://github.com/bluetomlee/NetEase-MusicBox
 
+![](https://github.com/yangxuan8282/img_host/raw/master/chrome_2018-09-27_22-49-36.png)
+
+- ranger(file manager)
+
+![](https://github.com/yangxuan8282/img_host/raw/master/chrome_2018-09-27_22-54-46.png)
+
+- micro(text editor)
+
+![](https://github.com/yangxuan8282/img_host/raw/master/chrome_2018-09-27_22-58-41.png)
+
 - http static server one-liners:
 
 https://gist.github.com/willurd/5720255
