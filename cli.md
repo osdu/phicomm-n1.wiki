@@ -55,6 +55,13 @@ https://gist.github.com/willurd/5720255
 ```
 telnet towel.blinkenlights.nl
 ```
+on alpine use `busybox-extra`:
+
+```
+busybox telnet towel.blinkenlights.nl
+```
+
+![](https://github.com/yangxuan8282/img_host/raw/master/chrome_2018-09-28_11-26-56.png)
 
 - web tools:
 
