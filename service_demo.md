@@ -18,7 +18,7 @@ git 管理应用
 
 云盘
 
-- nextclocd: http://disk.armhf.tw
+- nextcloud: http://disk.armhf.tw
 
 - kodexplorer: http://file.armhf.tw
 
@@ -75,6 +75,8 @@ git
 - aria2
 
 - xware(迅雷)，这个去 dockerhub 找个 arm 的就行，记得今年年初试的时候还能用
+
+其它还有很多服务可以部署，比如 minidlna 这种，配合远程下载可以方便放到电视上看，甚至 CI/CD 都可以，这里就不一一列举了 
 
 更多可部署的服务参照这里：
 
