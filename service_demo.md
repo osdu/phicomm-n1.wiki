@@ -14,21 +14,21 @@
 
 git 管理应用
 
-- gogs: http://git.armhf.tw
+- gogs: http://git.armhf.tw      [![Website git.armhf.tw](https://img.shields.io/website-up-down-green-red/http/git.armhf.tw.svg)](http://git.armhf.tw/)
 
 应该可以注册用户
 
 云盘
 
-- nextcloud: http://disk.armhf.tw
+- nextcloud: http://disk.armhf.tw       [![Website disk.armhf.tw](https://img.shields.io/website-up-down-green-red/http/disk.armhf.tw.svg)](http://disk.armhf.tw/)
 
-- kodexplorer: http://file.armhf.tw
+- kodexplorer: http://file.armhf.tw       [![Website file.armhf.tw](https://img.shields.io/website-up-down-green-red/http/file.armhf.tw.svg)](http://file.armhf.tw/)
 
 这个可以用 demo 用户登录，密码也是 demo
 
 桌面
 
-- pixel: http://vnc.armhf.tw
+- pixel: http://vnc.armhf.tw       [![Website vnc.armhf.tw](https://img.shields.io/website-up-down-green-red/http/vnc.armhf.tw.svg)](http://vnc.armhf.tw/)
 
 这个密码是 raspberry
 
