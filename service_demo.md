@@ -16,15 +16,21 @@ git 管理应用
 
 - gogs: http://git.armhf.tw
 
+应该可以注册用户
+
 云盘
 
 - nextcloud: http://disk.armhf.tw
 
 - kodexplorer: http://file.armhf.tw
 
+这个可以用 demo 用户登录，密码也是 demo
+
 桌面
 
 - pixel: http://vnc.armhf.tw
+
+这个密码是 raspberry
 
 ### 更多可部署的服务
 
