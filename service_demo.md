@@ -1,36 +1,28 @@
-只是演示用途，域名是临时的，稍后用到的 docker-compose.yml 会放到这个仓库
-
-主页面链接 (基本和这个页面一致)： http://git.armhf.tw/yangxuan8282/about
+当时运行用到的 compose 文件： https://github.com/yangxuan8282/phicomm-n1/tree/master/docker-compose
 
 ### Host
 
 斐讯 N1 盒子，运行 CentOS 7
 
-### 正在运行的服务
+### 当时运行的服务
 
 反向代理
 
-- traefik: http://traefik.armhf.tw
+- traefik
 
 git 管理应用
 
-- gogs: http://git.armhf.tw      [![Website git.armhf.tw](https://img.shields.io/website-up-down-green-red/http/git.armhf.tw.svg)](http://git.armhf.tw/)
-
-应该可以注册用户
+- gogs
 
 云盘
 
-- nextcloud: http://disk.armhf.tw       [![Website disk.armhf.tw](https://img.shields.io/website-up-down-green-red/http/disk.armhf.tw.svg)](http://disk.armhf.tw/)
+- nextcloud
 
-- kodexplorer: http://file.armhf.tw       [![Website file.armhf.tw](https://img.shields.io/website-up-down-green-red/http/file.armhf.tw.svg)](http://file.armhf.tw/)
-
-这个可以用 demo 用户登录，密码也是 demo
+- kodexplorer
 
 桌面
 
-- pixel: http://vnc.armhf.tw       [![Website vnc.armhf.tw](https://img.shields.io/website-up-down-green-red/http/vnc.armhf.tw.svg)](http://vnc.armhf.tw/)
-
-这个密码是 raspberry
+- pixel
 
 ### 更多可部署的服务
 
