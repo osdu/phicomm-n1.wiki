@@ -4,6 +4,18 @@
 
 CoreELEC/Sx05RE: http://www.right.com.cn/forum/thread-331363-1-1.html
 
-alpine: https://github.com/yangxuan8282/phicomm-n1/releases/tag/alpine
+my build:
 
-centos: https://github.com/yangxuan8282/phicomm-n1/releases/tag/centos
+Alpine: https://github.com/yangxuan8282/phicomm-n1/releases/tag/alpine
+
+CentOS: https://github.com/yangxuan8282/phicomm-n1/releases/tag/centos
+
+Debian: https://github.com/yangxuan8282/phicomm-n1/releases/tag/debian
+
+Deepin: https://www.right.com.cn/forum/thread-342750-1-1.html
+
+KaliOS: https://github.com/yangxuan8282/phicomm-n1/releases/tag/kali
+
+LibreELEC: https://github.com/yangxuan8282/phicomm-n1/releases/tag/libreelec
+
+device tree: https://github.com/yangxuan8282/phicomm-n1/releases/tag/dtb
