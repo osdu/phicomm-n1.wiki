@@ -1,3 +1,4 @@
+**skip u-boot, we are using vendor u-boot(2015) on emmc**
 
 https://github.com/150balbes/u-boot/tree/vim2.01
 
