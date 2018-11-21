@@ -20,4 +20,6 @@ KaliOS: https://github.com/yangxuan8282/phicomm-n1/releases/tag/kali
 
 LibreELEC: https://github.com/yangxuan8282/phicomm-n1/releases/tag/libreelec
 
+Archlinuxarm: https://github.com/yangxuan8282/phicomm-n1/releases/tag/archlinuxarm
+
 device tree: https://github.com/yangxuan8282/phicomm-n1/releases/tag/dtb
