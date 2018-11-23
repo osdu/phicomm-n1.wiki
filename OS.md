@@ -6,7 +6,7 @@ CoreELEC/Sx05RE: http://www.right.com.cn/forum/thread-331363-1-1.html
 
 LibreELEC: https://www.right.com.cn/forum/thread-329675-1-1.html
 
-my build:
+my build (root password toor, login: n1:phicomm):
 
 Alpine: https://github.com/yangxuan8282/phicomm-n1/releases/tag/alpine
 
