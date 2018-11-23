@@ -5,7 +5,7 @@ sudo apt install -y qemu-kvm qemu-utils qemu-efi libvirt-daemon-system virt-mana
 ```
 
 ```
-gpasswd -a $(whoami) libvirt
+sudo gpasswd -a $(whoami) libvirt
 newgrp libvirt
 ```
 
