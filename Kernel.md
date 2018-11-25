@@ -1,3 +1,12 @@
+upstream:
+
+to boot vanilla just need a patch like this and `defconfig`: https://lore.kernel.org/patchwork/patch/654154/
+
+this is required by amlogic u-boot(2015), otherwise we should have able to directly boot some distros with latest kernel like archlinuxarm
+
+community:
+
+150balbes's forked repository based on mainline and apply patches from mainline amlogic developer for better support
 
 Pre-built kernel in release is from [150balbes](https://github.com/150balbes), and it has mainline support now. 
 
