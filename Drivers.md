@@ -73,9 +73,9 @@ from dmesg output, there are some progress:
 [   13.559097] Bluetooth: hci0: BCM4345C0 (003.001.025) build 0252
 ```
 
-but the modules `serdev` can't load, so the bluetooth won't work
+and we need apply a patch: https://github.com/yangxuan8282/phicomm-n1/blob/master/kernel/alpine/APKBUILDs/linux-amlogic/bt-btbcm.patch
 
-if someone can find how to make it `serdev` work, the bluetooth should work
+after grab firmware we can pair devices with bluetootctl(provided by bluez)
 
 Drivers/Firmware:
 
